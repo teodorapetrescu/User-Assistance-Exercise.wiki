@@ -30,7 +30,8 @@ Also make sure you have the following kitchen tools:
 1. Place your loaf of bread on the cutting board.
 2. Using the knife for cutting bread, cut two slices. If your bread is already sliced, simply take two slices of bread from the bag. 
 3. Open the peanut butter jar, and grab a butter knife. 
-4. Grab a good chunk of peanut butter with your butter knife. Check the image below to see how much. 
+4. Grab a good chunk of peanut butter with your butter knife. Check the image below to see how much peanut butter to grab with your knife.
+
 ![Peanut butter and jelly jar with a butter knife](https://i1239.photobucket.com/albums/ff506/englishstud/Homemade-Peanut-Butter-Recipe-2_zpskm2sr12p.jpg)
 
 5. Carefully spread the peanut butter on one slice of bread. 
