@@ -40,9 +40,10 @@ Also make sure you have the following kitchen tools:
 6. Cook the peanuts in the oven for 10 minutes, until they change their color. 
 7. While they're still warm, place your peanuts in your food processor, and mix them until they turn into a paste. 
 
-**Tip**: Add more oil or even a small glass of water to make the paste smoother.  
+**Tip**: Add more oil or even a small glass of water to make the paste smoother. 
+ 
 8. Once your paste is ready, scrape it off the food processor, and place it in a jar. 
-9. Add salt and sugar to your taste, and mix everything together. Additionally, you may also add brown sugar or honey to make the butter even sweeter. 
+9. Add salt and sugar to your taste, and mix everything together. Additionally, you may also add brown sugar or honey to make the butter even sweeter.
 10. Store the jar in the refrigerator. 
 
 The result is a jar of simple homemade peanut butter. 
@@ -70,14 +71,14 @@ Also make sure you have the following kitchen tools:
 
 **Note**: You don't need to crush them until they've turned into a paste. 
 
-4. Place the crushed fruits in the pot. 
-5. Add one cup of sugar on top of the fruits. 
-5. Stir everything using a wooden spoon until you reach the first boil. 
-6. After you reach the first full boil, add the other cup of sugar. 
-7. Continue to stir until you reach a second full boil. 
-8. After the fruits are boiled, prepare your jars, and open their lids. 
-9. Fill in your jars with jam and place the lids back on. 
-10. Boil the jars for 5 minutes in a large pot filled with water.
+4. Place the crushed fruits in the pot.
+5. Add one cup of sugar on top of the fruits.
+6. Stir everything using a wooden spoon until you reach the first boil.
+7. After you reach the first full boil, add the other cup of sugar.
+8. Continue to stir until you reach a second full boil.
+9. After the fruits are boiled, prepare your jars, and open their lids.
+10. Fill in your jars with jam and place the lids back on.
+11. Boil the jars for 5 minutes in a large pot filled with water.
 
 **Note**: Don't let the water in the pot go above the lids of each jar. 
 
@@ -111,26 +112,27 @@ Also make sure you have the following kitchen tools:
 2. Add the yeast and sugar, and mix everything together with a wooden spoon. The mixture becomes bubbly and foamy. 
 
 **Note**: If the mixture doesn't become bubbly or foamy, your yeast might be stale. Throw everything away and start again.
- 
+
 3. Add the flour in another large bowl.
-4. Add the yeast and sugar mix, salt, sugar, and oil on top of the flour. 
-5. Mix everything together with a wooden spoon until you get a sticky dough. 
-6. Oil the inside of a third large bowl. 
-7. Place the ball of dough inside the third oiled bowl. 
+4. Add the yeast and sugar mix, salt, sugar, and oil on top of the flour.
+5. Mix everything together with a wooden spoon until you get a sticky dough.
+6. Oil the inside of a third large bowl.
+7. Place the ball of dough inside the third oiled bowl.
 8. Cover the dough with a cotton kitchen cloth, and put it in a warm place. 
 
-**Note**: If your kitchen isn't warm enough, try heating your oven to 200 Celsius degrees to make the room warmer and help the dough rise. 
+**Note**: If your kitchen isn't warm enough, try heating your oven to 200 Celsius degrees to make the room warmer and help the dough rise.
 
-9. Let the dough rise for 30 minutes. 
-10. After the dough rose enough, place the ball on a floured surface. 
-11. Punch and knead the dough until it softens. 
-12. Preheat your oven to 200 Celsius degrees. 
-13. Using a large knife, divide your dough into two pieces. 
+9. Let the dough rise for 30 minutes.
+10. After the dough rose enough, place the ball on a floured surface.
+11. Punch and knead the dough until it softens.
+12. Preheat your oven to 200 Celsius degrees.
+13. Using a large knife, divide your dough into two pieces.
 14. Using the same large knife, make small slits into the top of each section of the dough to give it that classic bread shape. Check the picture below to see an example. 
+
 ![Homemade loaf of bread](https://i1239.photobucket.com/albums/ff506/englishstud/Rustic-Bread-jpg_zpshokytrc2.jpg)
 
-15. Cover your oven tray with a baking sheet. 
-16. Place your two loaves of dough unto the oven tray. 
+15. Cover your oven tray with a baking sheet.
+16. Place your two loaves of dough unto the oven tray.
 17. Put the tray in the oven and let the bread bake for 30-40 minutes. 
 
 The result consists of at least two loaves of classic homemade bread that you can consume for a couple of days. 
