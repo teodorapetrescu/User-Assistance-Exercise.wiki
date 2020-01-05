@@ -184,7 +184,7 @@ The result is a simple peanut butter and jelly sandwich with ingredients of your
 # Index table 
 This is an index table containing all ingredients and kitchen tools required to follow the recipes in this user guide. All ingredients and tools are listed in alphabetical order. 
 
-These lists can help you with shopping for your ingredients should you decide you want to use this guide. 
+If you decide to follow the recipes in this user guide, these lists can help you with shopping for ingredients and tools needed to perform these tasks.
 
 ## Ingredients 
 * Brown sugar
